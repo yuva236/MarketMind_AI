@@ -1,0 +1,4 @@
+campaign_id,campaign_name,CTR,ROAS,CPA,recommendations
+CAMP_A,Brand Awareness,5.45,12.23,41.26,Strong ROAS. Consider gradually increasing budget. | Suggested daily budget: Rs. 4773.67
+CAMP_B,Product Promotion,3.53,3.08,155.51,Moderate ROAS. Test new creatives and audience segments. | Suggested daily budget: Rs. 1203.50
+CAMP_C,Retargeting Campaign,1.56,1.34,368.16,"Low ROAS. Review targeting, landing page and campaign costs. | Low CTR. Improve ad headlines, visuals and call-to-action. | High CPA. Optimize conversion funnel and audience targeting. | Suggested daily budget: Rs. 522.83"
